@@ -9,7 +9,7 @@ A Python solution that fetches an author's bio (`about`) and all paginated artic
    ```bash
    pip install -r requirements.txt
    ```
-3. Run the script (includes test cases for `epaga`, `saintamh`, `WisNorCan`, and `nonexistentuser`):
+3. Run the script (includes test cases for `epaga`, `saintamh`, `WisNorCan`, and `notrealuser`):
    ```bash
    python takeHomeTest.py
    ```
